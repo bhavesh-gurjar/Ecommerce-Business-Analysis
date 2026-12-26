@@ -88,3 +88,51 @@ summary.to_csv("reports/statistical_summary.csv")
 
 print("\nStatistical summary exported successfully!")
 
+# Sub-Category-wise Business Analysis
+
+print("\n========== SUB-CATEGORY-WISE ANALYSIS ==========")
+
+subcategory_analysis = df.groupby("Sub-Category")[["Sales", "Profit"]].sum()
+
+subcategory_analysis = subcategory_analysis.sort_values(
+    by="Profit", ascending=False
+)
+
+print(subcategory_analysis.to_string())
+
+# Top 10 Customers Analysis
+
+print("\n========== TOP 10 CUSTOMERS ==========")
+
+top_customers = df.groupby("Customer Name")["Sales"].sum()
+
+top_customers = top_customers.sort_values(
+    ascending=False
+).head(10)
+
+print(top_customers.to_string())
+
+# Top 10 Products Analysis
+
+print("\n========== TOP 10 PRODUCTS ==========")
+
+top_products = df.groupby("Product Name")["Sales"].sum()
+
+top_products = top_products.sort_values(
+    ascending=False
+).head(10)
+
+print(top_products.to_string())
+
+# Top 10 Loss-Making Products Analysis
+
+print("\n========== TOP 10 LOSS-MAKING PRODUCTS ==========")
+
+loss_products = df.groupby("Product Name")["Profit"].sum()
+
+loss_products = loss_products.sort_values(
+    ascending=True
+).head(10)
+
+print(loss_products.to_string())
+
