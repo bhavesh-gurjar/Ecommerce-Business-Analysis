@@ -114,6 +114,7 @@ Row ID, Order ID, Order Date, Ship Date, Ship Mode, Customer ID, Customer Name, 
 Note: Correlation indicates association, not causation.
 
 ## Project Folder Structure
+```text
 
 E-Commerce-Business-Analysis/
 │
@@ -121,8 +122,6 @@ E-Commerce-Business-Analysis/
 │   └── raw/
 │       └── cleaned/
 │           └── Superstore_Cleaned.xlsx
-│
-├── excel/
 │
 ├── sql/
 │   ├── Superstore_SQL.csv
@@ -140,7 +139,7 @@ E-Commerce-Business-Analysis/
 │   └── business_insights.txt
 │
 └── README.md
-
+```।
 
 
 
