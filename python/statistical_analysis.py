@@ -84,7 +84,7 @@ print(region_analysis.to_string())
 
 summary = df[["Sales", "Profit", "Quantity", "Discount"]].describe()
 
-summary.to_csv("reports/statistical_summary.csv")
+summary.to_csv("reports/statistical_summary.csv", index=False)
 
 print("\nStatistical summary exported successfully!")
 
@@ -135,4 +135,10 @@ loss_products = loss_products.sort_values(
 ).head(10)
 
 print(loss_products.to_string())
+
+
+
+
+
+
 
