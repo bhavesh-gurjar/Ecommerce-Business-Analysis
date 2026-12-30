@@ -21,12 +21,14 @@ FROM superstore;
 -- 5. Profit by Category
 SELECT Category, SUM(Profit) AS Total_Profit
 FROM superstore
-GROUP BY Category;
+GROUP BY Category
+ORDER BY Total_Profit DESC;
 
 -- 6. Sales by Category
 SELECT Category, SUM(Sales) AS Total_Sales
 FROM superstore
-GROUP BY Category;
+GROUP BY Category
+ORDER BY Total_Sales DESC;
 
 -- 7. Sales by Region
 SELECT Region, SUM(Sales) AS Total_Sales
@@ -62,6 +64,10 @@ ORDER BY Month;
 -- 12. Total Unique Orders
 SELECT COUNT(DISTINCT `Order ID`) AS Total_Orders
 FROM superstore;
+
+
+
+
 
 
 
