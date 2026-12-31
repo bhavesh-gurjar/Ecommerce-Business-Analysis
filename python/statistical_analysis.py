@@ -1,6 +1,4 @@
 import pandas as pd
-import numpy as np
-from scipy import stats
 
 # Load cleaned dataset
 df = pd.read_excel("data/raw/cleaned/Superstore_Cleaned.xlsx")
@@ -10,7 +8,7 @@ print(df.head())
 
 # Display dataset information
 print("\nDataset Information:")
-print(df.info())
+df.info()
 
 # Total records
 print("\nTotal Records:", len(df))
@@ -84,8 +82,11 @@ print(region_analysis.to_string())
 
 summary = df[["Sales", "Profit", "Quantity", "Discount"]].describe()
 
-summary.to_csv("reports/statistical_summary.csv", index=False)
-
+summary.to_csv(
+    "reports/statistical_summary.csv",
+    index=True,
+    index_label="Statistic"
+)
 print("\nStatistical summary exported successfully!")
 
 # Sub-Category-wise Business Analysis
